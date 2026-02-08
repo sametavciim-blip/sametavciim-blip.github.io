@@ -1,1 +1,0 @@
-# sametavciim-blip.github.io
